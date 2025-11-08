@@ -14,7 +14,7 @@
     p.lead{margin:0 0 20px;color:var(--muted)}
     .description{line-height:1.7;color:#222}
     .actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
-    .btn{background:var(--accent);color:#fff;border:0;padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer; font-size: 20px; font-weight:bold; }
+    .btn{background:#ff8fcf;color:#fff;border:0;padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer; font-size: 20px; font-weight:bold; }
     .btn:active{transform:translateY(1px)}
     .btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(37,99,235,0.12)}
     .small{font-size:13px;color:var(--muted)}
@@ -25,7 +25,7 @@
 <body>
   <div class="wrap">
     <main class="card" role="main">
-      <h1>〈真人與AI健康諮詢之接受度與信任度調查〉研究說明</h1>
+      <h1>〈真人與AI英語學習之接受度與信任度調查〉研究說明</h1>
 
       <div class="actions">
         <button id="startBtn" class="btn">開始填寫問卷</button>
@@ -38,8 +38,8 @@
       <section class="description" aria-labelledby="sec-title">
         <h2 id="sec-title" style="font-size:24px;margin:0 0 8px">研究目的與注意事項</h2>
         <ul>
-          <li style="margin-bottom: 10px;"><span style="font-size:20px; background-color:#f0f0f0; font-weight:bold;font-size:1.2em;">研究目的</span><span style="font-size:18px;line-height:1.8; padding:5px;">：透過模擬 AI 與真人提供健康諮詢的情境，從多面向了解人們對於 AI 與真人提供醫療服務的想法，最終觀察出兩者的大眾信任度與接受度。</span></li>
-          <li style="margin-bottom: 10px;"><span style="font-size:20px; background-color:#f0f0f0; font-weight:bold;font-size:1.2em;">研究方法</span><span style="font-size:18px;line-height:1.8; padding:5px;">：本研究以 UTAUT2 模型與隱私計算理論為架構，設計 13 個變數，並透過四種情境模擬呈現 AI 與真人提供健康諮詢的不同場景。問卷採李克特五點尺度設計，預計使用 SPSS 進行統計分析，探討信任度與接受度等變數差異，並提出結論與未來建議。</span></li>
+          <li style="margin-bottom: 10px;"><span style="font-size:20px; background-color:#f0f0f0; font-weight:bold;font-size:1.2em;">研究目的</span><span style="font-size:18px;line-height:1.8; padding:5px;">：透過模擬 AI 與真人提供英語學習建議的情境，從多面向了解人們對於 AI 與真人提供英語教學服務的想法，最終觀察出兩者的大眾信任度與接受度。</span></li>
+          <li style="margin-bottom: 10px;"><span style="font-size:20px; background-color:#f0f0f0; font-weight:bold;font-size:1.2em;">研究方法</span><span style="font-size:18px;line-height:1.8; padding:5px;">：本研究以 UTAUT2 模型與隱私計算理論為架構，設計 13 個變數，並透過四種情境模擬呈現 AI 與真人提供英語寫作／口說教學的場景。問卷採李克特五點尺度設計，預計使用 SPSS 進行統計分析，探討信任度與接受度等變數差異，並提出結論與未來建議。</span></li>
           <li style="margin-bottom: 10px;"><span style="font-size:20px; background-color:#f0f0f0; font-weight:bold;font-size:1.2em;">填答時間</span><span style="font-size:18px;line-height:1.8; padding:5px;">：約 4-5 分鐘，共50題，全選擇。</span><span style="font-size:20px;line-height:1.8; padding:5px;"></li>
           <li style="margin-bottom: 10px;"><span style="font-size:20px; background-color:#f0f0f0; font-weight:bold;font-size:1.2em;">隱私聲明</span><span style="font-size:18px;line-height:1.8; padding:5px;">：本入口網站僅為隨機分配問卷而設計，無法蒐集、儲存或追蹤任何使用者的個資與填答內容，問卷全程以 Google 表單匿名進行，亦無法辨識個別使用者身分，請放心填答。</span></li>
         </ul>
@@ -54,10 +54,10 @@
   <script>
     // ======= IMPORTANT: 在下面陣列中填入你四個 Google 表單的實際網址（完整 URL），例如：
     const FORMS = [
-      'https://docs.google.com/forms/d/e/1FAIpQLSdpwSb64lpkAunvBZJ5lNb0cEcfVRwK27rX1U4Y6cX5Z2mfOw/viewform',
-      'https://forms.gle/d9iL1AdwC4dSBSG3A',
-      'https://forms.gle/WazQT3CVwQ8qzZEK7',
-      'https://forms.gle/Ao94s9i5q8ceMeH59'
+      'https://docs.google.com/forms/d/e/1FAIpQLSfZE2wKypQ9XRTqPziOnRdAY4vp82cpZPfZA5y5c1ef65C5_Q/viewform?usp=header',
+      'https://docs.google.com/forms/d/e/1FAIpQLSf9K0ZC5RLG2RQbNOsuwwWNm2bFuzBNSVO20bQPTaUR2LdmLw/viewform?usp=header',
+      'https://docs.google.com/forms/d/e/1FAIpQLSccOKgB30JOJgcbHahmEyBpONu4JjHx8oU0doGnz6lApUm8Ow/viewform?usp=header',
+      'https://docs.google.com/forms/d/e/1FAIpQLSf-vnlmogZEgcg0N2NMm--Y3dNbksdsbywhyKQvpqHnCQwrOA/viewform?usp=header'
     ];
 
     const STORAGE_KEY = 'research_assigned_form_v1';
